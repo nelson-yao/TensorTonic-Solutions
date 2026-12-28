@@ -23,6 +23,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Fused Multiply-Add](https://www.tensortonic.com/problems/triton-fused-multiply-add?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a Triton fused multiply-add kernel with contiguous tiles, hardware FMA, and masked tail handling. |
+| [ReLU](https://www.tensortonic.com/problems/triton-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement ReLU activation in Triton with contiguous program tiles, branch-free rectification, and masked tails. |
 | [Vector Addition](https://www.tensortonic.com/problems/triton-vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/nelson_yaoxy?utm_source=github&utm_medium=community&utm_campaign=solutions)
